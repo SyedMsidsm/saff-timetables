@@ -1,0 +1,22 @@
+{
+ "places": [
+  {
+   "id": "bhatkal-official",
+   "name": "Bhatkal",
+   "timeZone": "Asia/Kolkata",
+   "tables": [
+    {
+     "file": "bhatkal/2026-12-10.prtt",
+     "firstDate": "2026-12-10",
+     "lastDate": "2027-01-08",
+     "revision": 1
+    }
+   ]
+  }
+ ],
+ "app": {
+  "versionCode": 7,
+  "url": "https://github.com/SyedMsidsm/Prayer/releases",
+  "urgent": false
+ }
+}
